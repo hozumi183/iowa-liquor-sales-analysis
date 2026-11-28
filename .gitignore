@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Raw and large processed datasets
+raw_data/
+iowa_liquor_cleaned.parquet
+*.csv
+
+# OS / IDE files
+.DS_Store
+.vscode/
